@@ -228,8 +228,13 @@ If both commands complete successfully, the local development environment is rea
 > **Important:** The `.env` values may connect the local website to the live Supabase project. Do not submit real quotes, modify customer data, change settings, or otherwise alter production data without authorization.
 
 
-## ERD
+## ERD and Database Schema
+Entity-Relationship Diagram (CSC 190 Draft)
+<br>
 <img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/909d7319-01c7-4868-b9a9-8b2f59b5dc6d" />
+<br>
+<br>
+Database Schema (Supabase - CSC 191 Implementation)
 <br>
 <img width="700" height="700" alt="Database overview of project" src="public/assets/databasePCLLC.png" />
 
