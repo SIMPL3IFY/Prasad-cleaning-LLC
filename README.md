@@ -231,22 +231,22 @@ If both commands complete successfully, the local development environment is rea
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/909d7319-01c7-4868-b9a9-8b2f59b5dc6d" />
 
 ## Landing Page
-<img width="800" height="700" alt="image" src="dist/assets/LandingPage1.jpg" />
+<img width="800" height="700" alt="image" src="public/assets/LandingPage1.jpg" />
 <br>
-<img width="800" height="700" alt="image" src="dist/assets/LandingPage2.jpg" />
+<img width="800" height="700" alt="image" src="public/assets/LandingPage2.jpg" />
 
 ## Contact Page
-<img width="800" height="700" alt="image" src="dist/assets/Contact Us page.jpg"/>
+<img width="800" height="700" alt="image" src="public/assets/Contact Us page.jpg"/>
 
 When A user wants to contact the client with a job, they can submit a request via this page.
 
 ## Admin Dashboard 
-<img width="800" height="700" alt="image" src="dist/assets/AdminDashboard.jpg" />
+<img width="800" height="700" alt="image" src="public/assets/AdminDashboard.jpg" />
 
 The view the admin/client will see when attemping to manage quotes.
 
 ## Customer Portal
-<img width="800" height="700" alt="image" src="dist/assets/CustomerPortal.jpg" />
+<img width="800" height="700" alt="image" src="public/assets/CustomerPortal.jpg" />
 
 The view a signed in customer will see when they wish to submit a review or rebook services.
 
