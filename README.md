@@ -230,8 +230,25 @@ If both commands complete successfully, the local development environment is rea
 ## ERD
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/909d7319-01c7-4868-b9a9-8b2f59b5dc6d" />
 
-## FrontEnd Demo
-<img width="800" height="700" alt="image" src="https://github.com/user-attachments/assets/dae7f2f3-ebb3-41bf-9e07-4300b6fef9b3" />
+## Landing Page
+<img width="800" height="700" alt="image" src="dist/assets/LandingPage1.jpg" />
+<br>
+<img width="800" height="700" alt="image" src="dist/assets/LandingPage2.jpg" />
+
+## Contact Page
+<img width="800" height="700" alt="image" src="dist/assets/Contact Us page.jpg"/>
+
+When A user wants to contact the client with a job, they can submit a request via this page.
+
+## Admin Dashboard 
+<img width="800" height="700" alt="image" src="dist/assets/AdminDashboard.jpg" />
+
+The view the admin/client will see when attemping to manage quotes.
+
+## Customer Portal
+<img width="800" height="700" alt="image" src="dist/assets/CustomerPortal.jpg" />
+
+The view a signed in customer will see when they wish to submit a review or rebook services.
 
 ## Timeline Key Milestones
 - Database Implementation 08/24 - 11/1
@@ -241,11 +258,11 @@ If both commands complete successfully, the local development environment is rea
 
 ## Contributors
 
-- Thinh Nguyen
-- Avneet Singh
-- Larry Vang
-- Rahul Chand
-- Sulvana Abushawish
-- Tuong Lo
-- Amaan Habib
-- Simrit Bajwa
+- Thinh Nguyen          - tpnguyen@csus.edu
+- Avneet Singh          - aasingh@csus.edu
+- Larry Vang            - larryvang@csus.edu
+- Rahul Chand           - rahulchand@csus.edu
+- Sulvana Abushawish    - Sabushawish@csus.edu
+- Tuong Lo              - tuonglo@csus.edu
+- Amaan Habib           - amaanhabib@csus.edu
+- Simrit Bajwa          - sbajwa2@csus.edu
