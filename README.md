@@ -73,7 +73,21 @@ git push -u origin feat/customer-login
 
 ## Testing
 
-_Placeholder — to be implemented in CSC 191._
+The project has four kinds of tests:
+
+- **Unit tests** (Vitest + React Testing Library) check one page or component at a time, with Supabase faked.
+- **Email notification tests** (Deno) check the emails our Supabase Edge Functions send. No real email is sent.
+- **Functional tests** (Selenium + pytest) run the whole site in a real Chrome browser.
+- **Security attack tests** (pytest) try attacks like SQL injection and forged tokens against the backend.
+
+Unit tests and email notification tests run automatically on every pull request. Selenium and security tests are run by hand.
+
+```
+npm run test:run            # run all unit tests
+npm run test:coverage       # show which lines the tests cover
+```
+
+See the [Testing Guide](Testing/README.md) for how to write tests and run each kind.
 
 ## Deployment
 
