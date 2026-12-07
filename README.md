@@ -229,14 +229,15 @@ If both commands complete successfully, the local development environment is rea
 
 
 ## ERD and Database Schema
-Entity-Relationship Diagram (CSC 190 Draft)
-<br>
-<img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/909d7319-01c7-4868-b9a9-8b2f59b5dc6d" />
-<br>
-<br>
+Entity-Relationship Diagram (CSC 191 Implementation)
+
+Solid lines are foreign keys. Dotted lines show a quote being moved to another table when it is accepted, declined or cancelled. `original_quote_id` keeps the id it had in `quotes`.
+
+<img width="900" alt="Entity-relationship diagram of the Supabase tables" src="public/assets/erdPCLLC.png" />
+
 Database Schema (Supabase - CSC 191 Implementation)
 <br>
-<img width="700" height="700" alt="Database overview of project" src="public/assets/databasePCLLC.png" />
+<img width="700" alt="Database overview of project" src="public/assets/databasePCLLC.png" />
 
 ## Landing Page
 <img width="800" height="700" alt="image" src="public/assets/LandingPage1.jpg" />
