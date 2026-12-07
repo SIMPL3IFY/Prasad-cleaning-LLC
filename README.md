@@ -2,17 +2,18 @@
 
 # Prasad's Cleaning LLC
 
-A web platform for a local cleaning business — built as a Senior Project for CSC 190/191 at Sacramento State.
+A web platform for a local cleaning business — built as a Senior Project for CSC 190/191 at California State University, Sacramento.
 
 ## Synopsis
 
-Prasad's Cleaning LLC is a full-stack web app that gives a small cleaning business an online presence and a self-service portal. Visitors can browse services, service areas, and testimonials; customers can manage their appointments; and admins can manage operations from a dashboard.
+Prasad’s Cleaning Services LLC is a local Sacramento cleaning business that offers cleaning services in the greater Sacramento area and the Bay Area. The web application provides prospective and recurring customers with informational pages to detail services offered by the business, a platform to conveniently set up a cleaning appointment or request a quote, and a dedicated customer portal page for interacting with the business. Additionally, the website includes an admin dashboard page for the business owner, Nigel Prasad, to manage customer appointments, incoming quotes from prospective customers, and update site content, such as the services page. The website functions as a centralized web tool for the company that simplifies appointment scheduling for the customer and improves workflow efficiency for the business owner.  
 
 ## Tech Stack
 
 - React
 - Java Spring Boot
 - Node.js
+- Dino
 
 ## Getting Started
 
@@ -250,11 +251,7 @@ The view the admin/client will see when attemping to manage quotes.
 
 The view a signed in customer will see when they wish to submit a review or rebook services.
 
-## Timeline Key Milestones
-- Database Implementation 08/24 - 11/1
-- Admin Portal 10/18
-- Calendy API Implementation 08/24 - 10/18
-- Vercel Hosting Implementation 10/19 - 11/1
+
 
 ## Contributors
 
