@@ -229,7 +229,9 @@ If both commands complete successfully, the local development environment is rea
 
 
 ## ERD
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/909d7319-01c7-4868-b9a9-8b2f59b5dc6d" />
+<img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/909d7319-01c7-4868-b9a9-8b2f59b5dc6d" />
+<br>
+<img width="700" height="700" alt="Database overview of project" src="public/assets/databasePCLLC.png" />
 
 ## Landing Page
 <img width="800" height="700" alt="image" src="public/assets/LandingPage1.jpg" />
