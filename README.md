@@ -13,7 +13,7 @@ Prasad’s Cleaning Services LLC is a local Sacramento cleaning business that of
 - React
 - Java Spring Boot
 - Node.js
-- Dino
+- Deno
 
 ## Getting Started
 
